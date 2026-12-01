@@ -1,0 +1,326 @@
+{
+  "about": "The bundled photographs of this starter: real stock photographs from Pexels, under the Pexels licence (not MIT) — see PHOTOS.md. `master` names the original file, kept outside the repository (the collection's git-ignored masters/ folder); `crop` and `retouch` are in the original's pixels. scripts/process-photos.mjs turns each into public/photos/<id>-<width>.avif|webp and src/site/photos.generated.ts. Retouching is non-generative only: a light blur over a small brand mark or printed label.",
+  "photos": [
+    {
+      "id": "hero-lamps",
+      "master": "pexels-986735.jpg",
+      "source": {
+        "site": "pexels",
+        "id": 986735,
+        "page": "https://www.pexels.com/photo/brown-pendant-lamps-986735/",
+        "photographer": "Nikolaos Dimou",
+        "profile": "https://www.pexels.com/@nickoloui/"
+      },
+      "crop": {
+        "left": 0,
+        "top": 200,
+        "width": 2266,
+        "height": 2832
+      },
+      "widths": [
+        480,
+        800,
+        1200
+      ],
+      "alt": "Woven copper-wire pendant lamps with filament bulbs glowing in a dark room."
+    },
+    {
+      "id": "consumer-unit",
+      "master": "pexels-5767595.jpg",
+      "source": {
+        "site": "pexels",
+        "id": 5767595,
+        "page": "https://www.pexels.com/photo/an-opened-switchbox-5767595/",
+        "photographer": "Ksenia Chernaya",
+        "profile": "https://www.pexels.com/@kseniachernaya/"
+      },
+      "retouch": [
+        {
+          "left": 830,
+          "top": 2040,
+          "width": 150,
+          "height": 90,
+          "blur": 7,
+          "why": "a small brand mark on one circuit breaker"
+        },
+        {
+          "left": 770,
+          "top": 870,
+          "width": 380,
+          "height": 190,
+          "blur": 5,
+          "why": "a meter's printed label and serial number"
+        }
+      ],
+      "crop": {
+        "left": 268,
+        "top": 380,
+        "width": 2000,
+        "height": 2500
+      },
+      "widths": [
+        480,
+        800,
+        1200
+      ],
+      "alt": "An open consumer unit set into a white wall, its circuit breakers and wiring exposed, with a cable running down from it."
+    },
+    {
+      "id": "rewire-backboxes",
+      "master": "pexels-3615735.jpg",
+      "source": {
+        "site": "pexels",
+        "id": 3615735,
+        "page": "https://www.pexels.com/photo/holes-on-white-wall-with-electrical-wires-3615735/",
+        "photographer": "La Miko",
+        "profile": "https://www.pexels.com/@lamiko/"
+      },
+      "widths": [
+        640,
+        1024,
+        1600
+      ],
+      "alt": "Four red back boxes cut into a white wall, with new wires coming out of them."
+    },
+    {
+      "id": "filament-pendants",
+      "master": "pexels-3804120.jpg",
+      "source": {
+        "site": "pexels",
+        "id": 3804120,
+        "page": "https://www.pexels.com/photo/light-bulbs-hanging-on-ceiling-in-light-room-3804120/",
+        "photographer": "Corinna Widmer",
+        "profile": "https://www.pexels.com/@corinna-widmer-2124981/"
+      },
+      "widths": [
+        480,
+        800,
+        1200
+      ],
+      "alt": "Three filament bulbs hanging on red fabric flex against a pale grey ceiling."
+    },
+    {
+      "id": "socket-hands",
+      "master": "pexels-5691590.jpg",
+      "source": {
+        "site": "pexels",
+        "id": 5691590,
+        "page": "https://www.pexels.com/photo/an-electrician-using-pliers-to-repair-the-ac-power-plugs-and-sockets-5691590/",
+        "photographer": "Ksenia Chernaya",
+        "profile": "https://www.pexels.com/@kseniachernaya/"
+      },
+      "widths": [
+        480,
+        800,
+        1200
+      ],
+      "alt": "Hands holding pliers beside unfinished sockets and a USB outlet on a dark grey wall."
+    },
+    {
+      "id": "socket-wiring",
+      "master": "pexels-5691602.jpg",
+      "source": {
+        "site": "pexels",
+        "id": 5691602,
+        "page": "https://www.pexels.com/photo/open-sockets-during-repair-at-home-5691602/",
+        "photographer": "Ksenia Chernaya",
+        "profile": "https://www.pexels.com/@kseniachernaya/"
+      },
+      "retouch": [
+        {
+          "left": 300,
+          "top": 2410,
+          "width": 200,
+          "height": 90,
+          "blur": 6,
+          "why": "a small brand mark on a socket module"
+        }
+      ],
+      "crop": {
+        "left": 0,
+        "top": 1415,
+        "width": 2537,
+        "height": 1691
+      },
+      "widths": [
+        640,
+        1024,
+        1600
+      ],
+      "alt": "A row of unfinished socket and switch modules on a grey wall, with wires coming from an open red back box."
+    },
+    {
+      "id": "ev-charging",
+      "master": "pexels-3846205.jpg",
+      "source": {
+        "site": "pexels",
+        "id": 3846205,
+        "page": "https://www.pexels.com/photo/white-car-charging-3846205/",
+        "photographer": "Rathaphon Nanthapreecha",
+        "profile": "https://www.pexels.com/@bank/"
+      },
+      "retouch": [
+        {
+          "left": 4400,
+          "top": 1840,
+          "width": 320,
+          "height": 160,
+          "blur": 8,
+          "why": "a small brand label on the charging plug"
+        }
+      ],
+      "widths": [
+        640,
+        1024,
+        1600
+      ],
+      "alt": "A white electric car plugged in to charge, its yellow cable running from the charging port."
+    },
+    {
+      "id": "testing-meter",
+      "master": "pexels-38292956.jpg",
+      "source": {
+        "site": "pexels",
+        "id": 38292956,
+        "page": "https://www.pexels.com/photo/close-up-of-multimeter-and-tools-on-table-38292956/",
+        "photographer": "Sphinxx69",
+        "profile": "https://www.pexels.com/@sphinxx69-2162007289/"
+      },
+      "widths": [
+        640,
+        1024,
+        1600
+      ],
+      "alt": "A digital multimeter with red and black test leads on a workbench, pliers and screwdrivers behind it."
+    },
+    {
+      "id": "breaker-panel",
+      "master": "pexels-10871737.jpg",
+      "source": {
+        "site": "pexels",
+        "id": 10871737,
+        "page": "https://www.pexels.com/photo/a-man-working-on-an-electric-switch-breakers-10871737/",
+        "photographer": "Annas Zakaria",
+        "profile": "https://www.pexels.com/@annaszakaria/"
+      },
+      "retouch": [
+        {
+          "left": 1200,
+          "top": 1680,
+          "width": 330,
+          "height": 260,
+          "blur": 9,
+          "why": "a manufacturer's name on the breaker"
+        }
+      ],
+      "widths": [
+        480,
+        800,
+        1200
+      ],
+      "alt": "An electrician in gloves and a hard hat, seen from behind, working on a circuit breaker in an open panel."
+    },
+    {
+      "id": "kitchen-strip",
+      "master": "pexels-10153052.jpg",
+      "source": {
+        "site": "pexels",
+        "id": 10153052,
+        "page": "https://www.pexels.com/photo/interior-design-of-a-kitchen-10153052/",
+        "photographer": "Jonathan Borba",
+        "profile": "https://www.pexels.com/@jonathanborba/"
+      },
+      "widths": [
+        640,
+        1024,
+        1600,
+        2048
+      ],
+      "alt": "A kitchen with an island and wooden cabinets, lit by warm LED strips under the shelves and cupboards."
+    },
+    {
+      "id": "white-pendants",
+      "master": "pexels-2123435.jpg",
+      "source": {
+        "site": "pexels",
+        "id": 2123435,
+        "page": "https://www.pexels.com/photo/two-copper-colored-pendant-lamps-2123435/",
+        "photographer": "Cats Coming",
+        "profile": "https://www.pexels.com/@catscoming/"
+      },
+      "widths": [
+        640,
+        1024,
+        1600
+      ],
+      "alt": "Two pendant lights with filament bulbs hanging in a plain white room."
+    },
+    {
+      "id": "backboxes-green",
+      "master": "pexels-7937305.jpg",
+      "source": {
+        "site": "pexels",
+        "id": 7937305,
+        "page": "https://www.pexels.com/photo/close-up-of-wires-in-outlets-7937305/",
+        "photographer": "Pavel Danilyuk",
+        "profile": "https://www.pexels.com/@pavel-danilyuk/"
+      },
+      "widths": [
+        640,
+        1024,
+        1600
+      ],
+      "alt": "Four green back boxes set in a freshly plastered wall, with grey cables fed into the outer two."
+    },
+    {
+      "id": "leeds-skyline",
+      "master": "pexels-30226376.jpg",
+      "source": {
+        "site": "pexels",
+        "id": 30226376,
+        "page": "https://www.pexels.com/photo/aerial-view-of-leeds-skyline-at-sunset-30226376/",
+        "photographer": "Manikuttan TK",
+        "profile": "https://www.pexels.com/@tkmanikuttan/"
+      },
+      "retouch": [
+        {
+          "left": 1770,
+          "top": 670,
+          "width": 70,
+          "height": 45,
+          "blur": 7,
+          "why": "a company logo at the top of a tower"
+        },
+        {
+          "left": 1780,
+          "top": 1520,
+          "width": 80,
+          "height": 60,
+          "blur": 7,
+          "why": "a logo on a rooftop"
+        },
+        {
+          "left": 1040,
+          "top": 1270,
+          "width": 90,
+          "height": 50,
+          "blur": 6,
+          "why": "small illuminated shop signs"
+        }
+      ],
+      "crop": {
+        "left": 0,
+        "top": 300,
+        "width": 3281,
+        "height": 1400
+      },
+      "widths": [
+        640,
+        1024,
+        1600,
+        2048
+      ],
+      "alt": "A city centre at sunset seen from above: towers and brick buildings under an orange and blue sky."
+    }
+  ]
+}
